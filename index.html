@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lagos Moves — help map how Lagos moves</title>
+<meta name="description" content="Share your Google Maps Timeline once a month and help build the first open map of how Lagos moves.">
+<style>
+  :root { --ink:#1b1b1b; --muted:#5b5b5b; --line:#e6e2d8; --bg:#fbf9f4; --accent:#e8a400; --deep:#14532d; }
+  * { box-sizing:border-box; }
+  body { margin:0; font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; color:var(--ink); background:var(--bg); }
+  main { max-width:640px; margin:0 auto; padding:28px 20px 60px; }
+  header { border-bottom:4px solid var(--accent); padding-bottom:18px; margin-bottom:8px; }
+  h1 { font-size:2rem; line-height:1.15; margin:0 0 10px; }
+  h2 { font-size:1.25rem; margin:34px 0 10px; color:var(--deep); }
+  p { margin:0 0 12px; }
+  .lead { font-size:1.1rem; color:var(--muted); }
+  .cta { display:block; text-align:center; background:var(--deep); color:#fff; text-decoration:none; font-weight:700; padding:16px; border-radius:12px; margin:22px 0 6px; font-size:1.1rem; }
+  .cta:focus-visible { outline:3px solid var(--accent); outline-offset:3px; }
+  .note { font-size:.9rem; color:var(--muted); text-align:center; }
+  ol { padding-left:1.3em; } li { margin-bottom:6px; }
+  .box { background:#fff; border:1px solid var(--line); border-radius:12px; padding:14px 18px; margin:12px 0; }
+  .box h3 { margin:0 0 8px; font-size:1.05rem; }
+  .path { font-weight:600; }
+  details { background:#fff; border:1px solid var(--line); border-radius:12px; padding:12px 18px; margin:10px 0; }
+  summary { font-weight:600; cursor:pointer; }
+  footer { margin-top:40px; padding-top:16px; border-top:1px solid var(--line); font-size:.9rem; color:var(--muted); }
+  a { color:var(--deep); }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <h1>Lagos Moves</h1>
+  <p class="lead">Nobody really knows how Lagos moves: which danfo routes are busiest, when traffic starts, what December does to the city. Your phone already knows a little. Lend it to us, once a month, and help build the first open map of how Lagos moves.</p>
+</header>
+
+<h2>What you do</h2>
+<div class="box">
+  <h3>Once: turn Timeline on (1 minute)</h3>
+  <p><b>Android:</b> <span class="path">Settings → Location → Location services → Timeline</span> → turn it on. Make sure Location is on too.</p>
+  <p><b>iPhone:</b> open <span class="path">Google Maps → your profile picture → Your Timeline</span> → turn it on. When asked, allow Google Maps location <b>"Always"</b>.</p>
+  <p>That's it. Go about your normal life. No app to install, nothing to type.</p>
+</div>
+<div class="box">
+  <h3>Once a month: send us your file (30 seconds)</h3>
+  <ol>
+    <li><b>Android:</b> <span class="path">Settings → Location → Location services → Timeline → Export Timeline data</span> → Continue → Save.<br>
+        <b>iPhone:</b> <span class="path">Google Maps → profile picture → Settings → Personal content → Export Timeline data</span>.</li>
+    <li>Tap the green button below and upload the file (usually called <b>Timeline.json</b>, in your Downloads).</li>
+  </ol>
+  <p>We'll send you a WhatsApp reminder each month so you don't have to remember.</p>
+</div>
+
+<a class="cta" id="upload" href="#">Upload my Timeline</a>
+<p class="note">You'll be asked to agree to the privacy terms below before uploading.</p>
+
+<h2>Your privacy comes first</h2>
+<div class="box">
+  <ol>
+    <li><b>We remove your private places.</b> Before anything else, we delete the start and end of every trip and every place you stay for a long time (home, work, church, a friend's house).</li>
+    <li><b>We never publish anyone's trips.</b> Only combined patterns from many people, like "danfos on this road are slowest at 7am".</li>
+    <li><b>We never sell your data.</b> Not to anyone.</li>
+    <li><b>Your original file is deleted</b> within 30 days of upload, once the cleaned version is made.</li>
+    <li><b>You can stop any time</b> and ask us to delete everything you've sent. Just email or WhatsApp us.</li>
+  </ol>
+</div>
+
+<h2>Common questions</h2>
+<details><summary>Do I need to tell you how I travelled or what I paid?</summary>
+<p>No. We work out danfo, BRT, keke, okada or walking from the trip itself. Once in a while we may send a one-line WhatsApp question about fares. Answering is optional.</p></details>
+<details><summary>Will it drain my battery or data?</summary>
+<p>Barely. Timeline is a Google feature that runs quietly in the background, and the monthly file is small.</p></details>
+<details><summary>I don't live on the Ikotun–Oshodi route. Can I still join?</summary>
+<p>Yes. Every trip anywhere in Lagos helps. We're starting our first detailed map on Ikotun–Oshodi, but we use everything.</p></details>
+<details><summary>Who can join?</summary>
+<p>Anyone 18 or older who lives or moves around in Lagos.</p></details>
+<details><summary>Who is behind this?</summary>
+<p>Lagos Moves is an independent research project by Samuel Abiodun Aguda, a Lagos-based data analyst. It is not part of any company. The first piece of the work, an open benchmark for matching Lagos places, is <a href="https://github.com/Biodun-ml/lagos-place-matching-benchmark">public here</a>.</p></details>
+
+<h2>Privacy notice</h2>
+<details><summary>Read the full notice</summary>
+<p><b>Who is responsible:</b> Samuel Abiodun Aguda, Lagos, Nigeria (samuelaguda77@gmail.com).</p>
+<p><b>What we collect:</b> the Google Maps Timeline file you choose to upload, the WhatsApp number you give for reminders, and optional fare answers.</p>
+<p><b>Why:</b> to study how people move around Lagos and publish combined, anonymous findings and maps.</p>
+<p><b>Legal basis:</b> your consent, under the Nigeria Data Protection Act 2023. You can withdraw it at any time.</p>
+<p><b>How we protect it:</b> files are kept in a private, access-restricted store. Private places are removed before any analysis. Original files are deleted within 30 days of upload. Only combined results from many people are ever published, never one person's trips.</p>
+<p><b>Sharing:</b> we do not sell or share your personal data. Published results cannot be traced back to you.</p>
+<p><b>Your rights:</b> you can ask to see, correct or delete your data, or stop taking part, by emailing samuelaguda77@gmail.com.</p>
+</details>
+
+<footer>
+  <p>Lagos Moves · an open research project · Lagos, Nigeria</p>
+</footer>
+</main>
+</body>
+</html>
